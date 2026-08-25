@@ -23,8 +23,8 @@ dist-ssr
 *.sln
 *.sw?
 
-# Raw duplicate source assets (already structured inside public/)
-*.zip
-frames/
-certificates/
-Man_sitting_at_desk_1080p_202608252019.mp4
+# Raw duplicate source assets in root (keep public/ tracked)
+/*.zip
+/frames/
+/certificates/
+/Man_sitting_at_desk_1080p_202608252019.mp4
