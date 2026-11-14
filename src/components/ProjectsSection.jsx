@@ -137,7 +137,7 @@ export default function ProjectsSection() {
               <GithubIcon className="w-6 h-6" />
             </div>
             <div>
-              <h4 className="text-lg font-display font-bold text-white">Explore All 23+ Repositories</h4>
+              <h4 className="text-lg font-display font-bold text-white">Explore All 26 Repositories</h4>
               <p className="text-xs sm:text-sm text-slate-400 font-normal">
                 Check out active commits, NLP pipelines, data science scripts, and open-source contributions on GitHub.
               </p>

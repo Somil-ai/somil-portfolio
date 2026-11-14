@@ -45,7 +45,7 @@ export default function Footer() {
           <div className="flex flex-wrap justify-center gap-6 text-xs font-mono text-slate-400">
             <a href="#about" className="hover:text-cyan-300 transition">About</a>
             <a href="#projects" className="hover:text-cyan-300 transition">Projects</a>
-            <a href="#certificates" className="hover:text-cyan-300 transition">Certificates (38+)</a>
+            <a href="#certificates" className="hover:text-cyan-300 transition">Certificates (41+)</a>
             <a href="#experience" className="hover:text-cyan-300 transition">Experience</a>
             <a href="#skills" className="hover:text-cyan-300 transition">Skills</a>
             <a href="#contact" className="hover:text-cyan-300 transition">Contact</a>

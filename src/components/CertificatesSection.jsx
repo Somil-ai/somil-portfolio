@@ -1,6 +1,6 @@
 import React, { useState, useMemo } from 'react';
 import { certificates } from '../data/portfolioData';
-import { Award, Search, Sparkles, ExternalLink, X, ChevronLeft, ChevronRight, ShieldCheck, ZoomIn } from 'lucide-react';
+import { Award, Search, Sparkles, ExternalLink, X, ChevronLeft, ChevronRight, ShieldCheck, ZoomIn, FileText } from 'lucide-react';
 
 export default function CertificatesSection() {
   const [activeCategory, setActiveCategory] = useState('All');
@@ -59,7 +59,7 @@ export default function CertificatesSection() {
             <span className="text-cyan-400">03 //</span> VERIFIED CREDENTIALS
           </div>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-extrabold text-white">
-            38+ Certificate <span className="text-gradient">Galaxy & Honors</span>
+            {certificates.length}+ Certificates <span className="text-gradient">Galaxy & Honors</span>
           </h2>
           <p className="text-slate-400 text-sm sm:text-base max-w-2xl mt-3 font-normal">
             Certified across Space Technology (ISRO), IITs (Bombay, Roorkee, Madras), Generative AI (Google Cloud, TCS), and National Hackathons.
@@ -125,12 +125,22 @@ export default function CertificatesSection() {
             >
               {/* Image Preview with Hover Zoom */}
               <div className="relative aspect-[4/3] bg-slate-950 overflow-hidden">
-                <img
-                  src={cert.image}
-                  alt={cert.title}
-                  loading="lazy"
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100"
-                />
+                {cert.image.toLowerCase().endsWith('.pdf') ? (
+                  <iframe
+                    src={`${cert.image}#toolbar=0&navpanes=0&scrollbar=0`}
+                    title={`${cert.title} certificate preview`}
+                    loading="lazy"
+                    tabIndex={-1}
+                    className="w-full h-full pointer-events-none"
+                  />
+                ) : (
+                  <img
+                    src={cert.image}
+                    alt={cert.title}
+                    loading="lazy"
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100"
+                  />
+                )}
                 <div className="absolute inset-0 bg-gradient-to-t from-[#030712] via-transparent to-transparent opacity-60 group-hover:opacity-30 transition-opacity" />
 
                 {/* Issuer Badge */}
@@ -220,11 +230,19 @@ export default function CertificatesSection() {
 
             {/* Modal Certificate Image Display */}
             <div className="relative flex-grow bg-slate-950 p-2 sm:p-4 flex items-center justify-center overflow-auto max-h-[60vh]">
-              <img
-                src={activeModalCert.image}
-                alt={activeModalCert.title}
-                className="max-h-[56vh] w-auto object-contain rounded-xl shadow-2xl border border-slate-800"
-              />
+              {activeModalCert.image.toLowerCase().endsWith('.pdf') ? (
+                <iframe
+                  src={activeModalCert.image}
+                  title={`${activeModalCert.title} certificate`}
+                  className="w-full h-[56vh] rounded-xl border border-slate-800"
+                />
+              ) : (
+                <img
+                  src={activeModalCert.image}
+                  alt={activeModalCert.title}
+                  className="max-h-[56vh] w-auto object-contain rounded-xl shadow-2xl border border-slate-800"
+                />
+              )}
 
               {/* Prev / Next Buttons */}
               <button
@@ -255,6 +273,11 @@ export default function CertificatesSection() {
 
               <div className="flex items-center gap-2 font-mono text-xs text-slate-400 self-end sm:self-center">
                 <span>Category: {activeModalCert.category}</span>
+                {activeModalCert.image.toLowerCase().endsWith('.pdf') && (
+                  <a href={activeModalCert.image} target="_blank" rel="noopener noreferrer" className="ml-2 inline-flex items-center gap-1 text-cyan-300 hover:text-cyan-100">
+                    <FileText className="w-3.5 h-3.5" /> Open PDF
+                  </a>
+                )}
               </div>
             </div>
 

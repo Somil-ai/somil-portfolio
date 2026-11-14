@@ -109,7 +109,7 @@ export default function HeroSection() {
                 className="px-6 py-3.5 rounded-2xl bg-slate-900/90 hover:bg-slate-800/90 border border-cyan-500/30 hover:border-cyan-400/60 text-slate-200 hover:text-cyan-300 font-medium text-sm transition-all flex items-center gap-2 backdrop-blur-md shadow-lg shadow-black/40"
               >
                 <Award className="w-4 h-4 text-cyan-400" />
-                <span>Inspect 38+ Certificates</span>
+                <span>Inspect 41+ Certificates</span>
               </a>
 
               <a

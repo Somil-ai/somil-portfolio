@@ -8,7 +8,7 @@ export const personalInfo = {
     "Space Tech & Open Source Explorer"
   ],
   tagline: "Engineering intelligent autonomous AI systems, deep transformer models, and next-generation 3D full-stack applications.",
-  bio: "I am an AI & Full-Stack Developer and B.Tech CSE (Artificial Intelligence) scholar at Teerthanker Mahaveer University. I specialize in building end-to-end Machine Learning pipelines, Computer Vision health diagnostic tools, Transformer-based speech/NLP architectures, and responsive 3D web experiences. Having completed prestigious training with ISRO, multiple certifications from IIT Bombay and NPTEL, and internship roles at EliteTech and Acmegrade, I engineer scalable solutions for real-world impact.",
+  bio: "I am an AI/ML and backend developer and B.Tech CSE (Artificial Intelligence) scholar at Teerthanker Mahaveer University. I build machine learning applications, computer vision tools, APIs, and web experiences. My experience includes AI/ML internships with Edunet Foundation, EliteTech, and Acmegrade, alongside training with ISRO, IIT Bombay, and NPTEL.",
   location: "Moradabad, Uttar Pradesh, India",
   university: "Teerthanker Mahaveer University (TMU)",
   degree: "B.Tech in Computer Science & Engineering (Specialization in AI)",
@@ -20,8 +20,8 @@ export const personalInfo = {
     twitter: "https://x.com/SOMILLOL1006"
   },
   stats: [
-    { label: "GitHub Repositories", value: "23+", icon: "Github" },
-    { label: "Verified Certifications", value: "38+", icon: "Award" },
+    { label: "GitHub Repositories", value: "26+", icon: "Github" },
+    { label: "Verified Certifications", value: "41+", icon: "Award" },
     { label: "Internships & Bootcamps", value: "4+", icon: "Briefcase" },
     { label: "Hackathons & Challenges", value: "6+", icon: "Trophy" }
   ]
@@ -135,6 +135,42 @@ export const projects = [
     highlight: "IoT & Hardware Integration",
     stars: 4,
     metrics: "Sub-second Emergency Latency"
+  },
+  {
+    id: "farmeasy",
+    title: "FarmEasy: Smart Agriculture Platform",
+    category: "AI & Machine Learning",
+    description: "Agriculture platform for crop disease detection, weather alerts, irrigation management, marketplace access, and farm analytics.",
+    tags: ["React", "TypeScript", "Tailwind CSS", "Vite", "Agriculture"],
+    githubUrl: "https://github.com/Somil-ai/farmeasy",
+    featured: true,
+    highlight: "Smart Agriculture",
+    stars: 0,
+    metrics: "Crop, weather, irrigation, and farm analytics features"
+  },
+  {
+    id: "tweet-analyzer",
+    title: "Tweet Analyzer",
+    category: "AI & Machine Learning",
+    description: "A repository for analyzing tweets and exploring social media text insights.",
+    tags: ["NLP", "Social Media", "Text Analysis"],
+    githubUrl: "https://github.com/Somil-ai/tweet-analyzer",
+    featured: false,
+    highlight: "Social Text Analysis",
+    stars: 0,
+    metrics: "Explore the implementation in the repository"
+  },
+  {
+    id: "trust-block-registry",
+    title: "Trust Block Registry",
+    category: "Web3 & Systems",
+    description: "A web application project focused on a trust and registry concept. See the repository for implementation details.",
+    tags: ["TypeScript", "Web Application", "Registry"],
+    githubUrl: "https://github.com/Somil-ai/trust_block_registry",
+    featured: false,
+    highlight: "Registry System",
+    stars: 0,
+    metrics: "See repository for implementation details"
   }
 ];
 
@@ -281,13 +317,13 @@ export const certificates = [
   },
   {
     id: "cert-edunet",
-    title: "AI & Emerging Technologies Certification",
+    title: "AI & Machine Learning Internship",
     issuer: "Edunet Foundation / AICTE / IBM",
     category: "Internships & Industry",
     image: "/certificates/edunetfoundation.jpg",
     date: "2024",
     badge: "Edunet / IBM",
-    highlight: "Cloud computing architectures, AI fundamentals & enterprise digital skills."
+    highlight: "AI and machine learning internship training delivered by Edunet Foundation with AICTE and IBM."
   },
   {
     id: "cert-tmu-hackathon",
@@ -518,10 +554,50 @@ export const certificates = [
     date: "2024",
     badge: "Reverse Eng",
     highlight: "Binary analysis, memory debugging & autonomous script automation."
+  },
+  {
+    id: "cert-ai-claude-workshop",
+    title: "AI Tools & Claude Workshop",
+    issuer: "Workshop Certificate",
+    category: "AI & Machine Learning",
+    image: "/certificates/ai-tools-claude-workshop.pdf",
+    date: "2026",
+    badge: "AI Workshop",
+    highlight: "Workshop covering practical AI tools and Claude. Open the PDF to view the original certificate."
+  },
+  {
+    id: "cert-icdtis-2026",
+    title: "ICDTIS 2026",
+    issuer: "ICDTIS 2026",
+    category: "Leadership & Development",
+    image: "/certificates/somil-jain-icdtis-2026.pdf",
+    date: "2026",
+    badge: "ICDTIS 2026",
+    highlight: "ICDTIS 2026 certificate awarded to Somil Jain. Open the PDF to view the original certificate."
+  },
+  {
+    id: "cert-niit-cyber-ai-prime",
+    title: "Cyber Awareness & AI Prime",
+    issuer: "NIIT Foundation",
+    category: "Cloud & Data",
+    image: "/certificates/niit-foundation-cyber-awareness-ai-prime.pdf",
+    date: "2026",
+    badge: "NIIT Foundation",
+    highlight: "Cyber awareness and AI Prime learning certificate. Open the PDF to view the original certificate."
   }
 ];
 
 export const experiences = [
+  {
+    id: "exp-backend",
+    role: "Backend Developer",
+    company: "The Correct Steps",
+    location: "Remote",
+    period: "September 2026 - Present",
+    type: "Employment",
+    description: "Working as a Backend Developer at The Correct Steps, building backend features and supporting API integration, application logic, and data handling.",
+    skills: ["Node.js", "Express", "REST APIs", "SQL", "Git"]
+  },
   {
     id: "exp-1",
     role: "Artificial Intelligence & Machine Learning Intern",
@@ -531,6 +607,16 @@ export const experiences = [
     type: "Internship",
     description: "Developed and deployed state-of-the-art machine learning models across audio, NLP, and vision domains. Spearheaded the implementation of Wav2Vec 2.0 speech transcription, Transformer-based text summarization engines, text generation systems, and Neural Style Transfer algorithms with optimized GPU inference.",
     skills: ["Python", "PyTorch", "Wav2Vec 2.0", "Hugging Face", "Transformers", "Neural Style Transfer", "NLP"]
+  },
+  {
+    id: "exp-edunet",
+    role: "AI & Machine Learning Intern",
+    company: "Edunet Foundation",
+    location: "Remote",
+    period: "2024",
+    type: "Internship",
+    description: "Completed AI and machine learning internship training with Edunet Foundation. Built practical experience applying AI/ML concepts through project-based work.",
+    skills: ["Python", "Machine Learning", "Artificial Intelligence", "Data Analysis"]
   },
   {
     id: "exp-2",

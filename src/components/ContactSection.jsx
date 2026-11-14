@@ -137,7 +137,7 @@ export default function ContactSection() {
                   <GithubIcon className="w-5 h-5 text-purple-400" />
                   <div>
                     <p className="text-xs font-semibold text-white">GitHub Profile</p>
-                    <p className="text-[10px] font-mono text-slate-400">@Somil-ai (23+ Repos)</p>
+                    <p className="text-[10px] font-mono text-slate-400">@Somil-ai (26 Repos)</p>
                   </div>
                 </div>
                 <ArrowUpRight className="w-4 h-4 text-slate-500 group-hover:text-purple-400 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
